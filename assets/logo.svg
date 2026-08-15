@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="LumenFlow logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#ff7abe"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0a0c14"/>
+  <path d="M64 18c14 22 38 30 38 58 0 22-17 34-38 34S26 98 26 76c0-28 24-36 38-58z"
+        fill="url(#g)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="44" cy="70" r="6" fill="#0a0c14" opacity="0.85"/>
+  <circle cx="64" cy="52" r="8" fill="#0a0c14" opacity="0.85"/>
+  <circle cx="84" cy="70" r="6" fill="#0a0c14" opacity="0.85"/>
+</svg>

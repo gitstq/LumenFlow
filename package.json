@@ -1,0 +1,78 @@
+{
+  "name": "lumenflow",
+  "version": "1.0.0",
+  "description": "A zero-dependency, tree-shakeable generative visual-effects engine for the web. Animate stunning particle, flow-field, aurora, plasma and confetti scenes on any canvas.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./presets": {
+      "types": "./dist/presets.d.ts",
+      "import": "./dist/presets.js",
+      "require": "./dist/presets.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsup",
+    "build:lib": "tsup",
+    "build:demo": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests demo --ext .ts,.tsx",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\" \"demo/**/*.{ts,tsx,html}\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "canvas",
+    "animation",
+    "generative-art",
+    "visual-effects",
+    "particles",
+    "flow-field",
+    "aurora",
+    "plasma",
+    "confetti",
+    "background",
+    "creative-coding",
+    "zero-dependency",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "琦琦 (gitstq)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitstq/LumenFlow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gitstq/LumenFlow/issues"
+  },
+  "homepage": "https://github.com/gitstq/LumenFlow",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.13.0",
+    "@typescript-eslint/parser": "^7.13.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.0",
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.0",
+    "vitest": "^1.6.0"
+  }
+}

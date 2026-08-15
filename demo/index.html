@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LumenFlow — Generative visual effects for the web</title>
+    <meta
+      name="description"
+      content="A zero-dependency, tree-shakeable generative visual-effects engine. Animate aurora, particles, flow fields, plasma and confetti on any canvas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="stage" class="stage"></canvas>
+    <div class="stage-fade"></div>
+
+    <header class="nav">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>LumenFlow</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#effects">Effects</a>
+        <a href="#usage">Usage</a>
+        <a href="https://github.com/gitstq/LumenFlow" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Zero-dependency · Canvas 2D · TypeScript</p>
+        <h1 class="hero-title">
+          Generative visual effects<br />
+          <span class="grad">for the modern web.</span>
+        </h1>
+        <p class="hero-sub">
+          LumenFlow is a tiny, tree-shakeable engine that turns a single
+          <code>&lt;canvas&gt;</code> into a living, breathing scene — auroras,
+          particles, flow fields and more. No dependencies. No GPU shaders.
+          Just elegant code.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#usage">Get started</a>
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/gitstq/LumenFlow"
+            target="_blank"
+            rel="noreferrer"
+            >Star on GitHub</a
+          >
+        </div>
+      </section>
+
+      <section id="effects" class="section">
+        <div class="section-head">
+          <p class="eyebrow">The gallery</p>
+          <h2 class="section-title">Five scenes, one engine.</h2>
+          <p class="section-sub">
+            Each effect lives behind a live canvas in this very page. Click an
+            effect to switch the hero to its scene.
+          </p>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section id="usage" class="section usage">
+        <div class="section-head">
+          <p class="eyebrow">Quickstart</p>
+          <h2 class="section-title">Three lines of code.</h2>
+        </div>
+        <pre class="code"><code>import { LumenFlow } from "lumenflow";
+
+const flow = new LumenFlow({
+  canvas: document.querySelector("#c"),
+  effect: "aurora",
+});</code></pre>
+        <div class="usage-actions">
+          <a class="btn btn-primary" href="https://github.com/gitstq/LumenFlow" target="_blank" rel="noreferrer">
+            Read the docs
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 LumenFlow · MIT License</span>
+      <span>Built for the open web</span>
+    </footer>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
